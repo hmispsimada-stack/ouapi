@@ -3,7 +3,8 @@ import { AppController } from './app.controller';
 import { AppService } from './app.service';
 import { ConfigModule, ConfigService } from '@nestjs/config';
 import { TypeOrmModule } from '@nestjs/typeorm';
-import { OrgUnitsModule } from './org_units/org_units.module';
+
+import { OrganisationUnitsModule } from './organisation_units/organisation_units.module';
 
 @Module({
   imports: [
@@ -22,7 +23,8 @@ import { OrgUnitsModule } from './org_units/org_units.module';
         synchronize: true,
       }),
     }),
-    OrgUnitsModule,
+
+    OrganisationUnitsModule,
   ],
   controllers: [AppController],
   providers: [AppService],
